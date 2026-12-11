@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [3.80.0] - 2026-12-11
+
+### Changed
+
+- Update parent from 14.0.0 to 14.1.0
+
 ## [3.79.0] - 2026-12-10
 
 ### Changed
