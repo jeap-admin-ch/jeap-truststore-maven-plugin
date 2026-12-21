@@ -2,7 +2,7 @@ publiccodeYmlVersion: 0.4.0
 name: jeap-truststore-maven-plugin
 applicationSuite: jEAP
 softwareVersion: 3.85.0
-releaseDate: 2026-12-19
+releaseDate: 2026-12-21
 url: "https://github.com/jeap-admin-ch/jeap-truststore-maven-plugin.git"
 landingURL: "https://github.com/jeap-admin-ch/jeap"
 platforms:
